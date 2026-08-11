@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+sentence-transformers
+chromadb
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+pymupdf4llm
+python-pptx
+numpy
+python-multipart
